@@ -50,7 +50,6 @@ export default function App() {
       id: ++gestureId.current,
     });
     if (avatarVisible) setTourStarted(true);
-    document.title = `${chapters[chapter].label} — Sourav / In Person`;
   }, [chapter, avatarVisible]);
 
   const scrollSelection = Math.min(2, Math.floor(contentProgress * 3));
