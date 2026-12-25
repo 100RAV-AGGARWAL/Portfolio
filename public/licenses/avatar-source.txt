@@ -1,0 +1,16 @@
+PERSONAL AVATAR SOURCE
+
+The folded-arms-v10 model in /assets/avatar/sourav.glb uses the skeleton
+and hands of the supplied Avaturn model (2).glb. The rest pose, inverse
+bind matrices, proportions, clothing and shoes have been reauthored.
+
+The head, hair, shirt, arms and watch are modeled from the user's supplied
+bust and body views. The body turnaround also guides the trousers, shoes
+and staggered stance. The face and cloth use texture samples from the
+supplied renders. The static fallback is rendered locally from this guide.
+No original screenshots or source photos are distributed.
+
+The likeness, source model and reference artwork remain personal assets.
+This notice grants no independent license to the likeness, mesh or textures.
+The animation library has separate provenance in quaternius-motion.txt.
+The build validates the selected GLB digest recorded in src/data/avatar.js.

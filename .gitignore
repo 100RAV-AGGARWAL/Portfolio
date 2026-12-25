@@ -1,10 +1,13 @@
-node_modules
-.DS_Store
-dist
-dist-ssr
+node_modules/
+dist/
+artifacts/
+.vite/
+.npm-cache/
 *.local
-node_modules/*
-build
-
-# Contentlayer
-.contentlayer
+photos/
+private/
+test-results/
+.vercel/
+*.log
+.env*
+!.env.example

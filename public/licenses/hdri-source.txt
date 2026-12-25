@@ -1,0 +1,32 @@
+STUDIO ENVIRONMENT HDRI
+
+Asset: Studio Small 09
+Creator: Sergej Majboroda
+Publisher: Poly Haven
+License: CC0 1.0 Universal (CC0-1.0), Public Domain Dedication
+License terms: https://creativecommons.org/publicdomain/zero/1.0/
+Publisher license: https://polyhaven.com/license
+Asset page: https://polyhaven.com/a/studio_small_09
+
+Local file: /assets/environment/studio-small-09-1k.hdr
+Official source download:
+https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/studio_small_09_1k.hdr
+
+Downloaded and verified: 2026-10-24
+Format: Radiance RGBE HDR, equirectangular panorama
+Dimensions: 1024 x 512 pixels
+File size: 1,615,248 bytes
+SHA-256: e7cfda5f4e98e623db12b8bfd0184e048488e4855d9c83e2751fb44a32e80c45
+Modifications: None. The original 1K HDR download is distributed unchanged.
+
+The file was decoded successfully with Three.js r180 HDRLoader. It provides
+high-dynamic-range studio illumination and reflections, using large softboxes.
+The portfolio serves this asset locally; no external asset host is required
+at runtime. Higher-resolution originals are available from the creator page.
+
+CC0 permits redistribution and use in personal and commercial projects.
+Attribution is retained as a courtesy; it is not a CC0 requirement.
+Poly Haven support: https://www.patreon.com/polyhaven
+
+Only the HDR asset is distributed. Poly Haven's website artwork, example
+renders, branding and page text are not included in this asset license notice.

@@ -1,0 +1,43 @@
+HUMAN AVATAR MOTION ASSETS
+
+Quaternius Universal Animation Library and Universal Animation Library 2
+Creator: Quaternius (Tomas Laulhe)
+License: CC0 1.0 Universal (CC0 1.0), Public Domain Dedication
+https://creativecommons.org/publicdomain/zero/1.0/
+Full legal text: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+Official source packs:
+https://quaternius.itch.io/universal-animation-library
+https://quaternius.itch.io/universal-animation-library-2
+https://quaternius.com/packs/universalanimationlibrary.html
+https://quaternius.com/packs/universalanimationlibrary2.html
+
+The free Standard archives were downloaded on 2026-10-24. Both contain a
+License.txt explicitly granting CC0 1.0. No paid or account-restricted assets
+are included. Consider supporting the creator: https://www.patreon.com/quaternius
+
+Clips distributed in /assets/avatar/human-motion.json:
+- Idle_Loop: adapted from UAL1, with finger curl relaxed toward the target rest pose.
+- Idle_Talking_Loop: adapted from UAL1.
+- Yes: adapted from UAL2 with an authored raised hand.
+- Idle_FoldArms_Loop: adapted from UAL2.
+- Wave: portfolio-authored greeting with the CC0 idle torso motion.
+
+The portfolio uses the torso, neck and head motion retargeted from the
+65-joint source rig. The folded-arms-v10 guide uses a 52-joint skeleton.
+The feet stay planted. The greeting animates both shoulders, elbows and
+wrists, with a relaxed finger curl on the lowered hand. The hands return
+to their folded rest pose.
+
+Source file SHA-256 checksums:
+UAL1_Standard.glb
+69591853d817488edaa8fd9bf8fc1d821eaeaf789f8627b3cd23b41c4ed67997
+UAL2_Standard.glb
+8cee20ab1bc55130092447e810e26df22dd2803eccc54f52137a7d54d7ab88a8
+
+This notice applies to the animation data only. The user's supplied avatar mesh,
+likeness, textures and other portfolio assets are not covered by this dedication.
+The source mannequin geometry is not distributed in the runtime motion file.
+
+Current runtime specifications: docs/avatar.md in the project source.
+The historical conversion tooling is not part of the deployed application.

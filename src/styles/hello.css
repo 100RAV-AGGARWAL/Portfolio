@@ -1,0 +1,491 @@
+/* Preserve the original opening while the later chapters use the editorial design. */
+@layer components {
+  .chapter-0 {
+    --gutter: clamp(28px, 4.4vw, 84px);
+    --line: #ffffff38;
+  }
+  .chapter-0 .studio-background {
+    background: radial-gradient(ellipse at 63% 36%, #554938 0, #24241e 32%, #111310 66%);
+  }
+  .chapter-0 .studio-background::after {
+    opacity: 0.04;
+  }
+  .chapter-0 .site-header {
+    padding: 29px var(--gutter);
+  }
+  .chapter-0 .brand {
+    gap: 13px;
+    font-size: 16px;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+  }
+  .chapter-0 .brand strong {
+    font-weight: 850;
+    font-size: 19px;
+    letter-spacing: 0.08em;
+  }
+  .chapter-0 .brand-divider {
+    color: inherit;
+  }
+  .chapter-0 .brand > span:last-child {
+    font-family: var(--mono);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: 0.16em;
+    color: inherit;
+  }
+  .chapter-0 .header-nav {
+    gap: 26px;
+    font-size: 13px;
+  }
+  .chapter-0 .contact-link {
+    gap: 9px;
+  }
+  .chapter-0 .contact-link svg {
+    width: 18px;
+    height: 18px;
+  }
+  .chapter-0 .nav-divider {
+    height: 16px;
+  }
+  .chapter-0 .chapter-menu {
+    top: 80px;
+    padding: 25px;
+    background: #1e201cef;
+    border-color: #aaa99b4d;
+    border-radius: 9px;
+  }
+  .chapter-0 .chapter-menu button {
+    font-family: 'Manrope Variable', Arial, sans-serif;
+    font-size: 19px;
+  }
+  .chapter-0 .hero-portrait {
+    position: absolute;
+    height: 126svh;
+    width: auto;
+    max-width: none;
+    right: 3.2vw;
+    top: -4svh;
+    object-fit: contain;
+    mask-image: linear-gradient(90deg, transparent 0%, black 13%, black 90%, transparent 100%);
+  }
+  .chapter-0 .hello-copy {
+    position: absolute;
+    left: var(--gutter);
+    top: 16.2%;
+    z-index: 1;
+  }
+  .chapter-0 .hello-copy .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 19px;
+    font-size: 11px;
+    letter-spacing: 0.11em;
+    color: var(--paper);
+  }
+  .chapter-0 .live-dot {
+    width: 9px;
+    height: 9px;
+    box-shadow: 0 0 15px #d6f76c22;
+  }
+  .chapter-0 h1 {
+    font-family: 'Inter Variable', sans-serif;
+    font-size: clamp(88px, min(12.2vw, 19svh), 210px);
+    font-weight: 900;
+    letter-spacing: -0.065em;
+    line-height: 0.76;
+  }
+  .chapter-0 h1 span {
+    display: block;
+  }
+  .chapter-0 .hero-actions {
+    display: flex;
+    gap: 14px;
+    margin-top: 24px;
+  }
+  .chapter-0 .hero-actions .button {
+    min-height: 50px;
+    padding: 13px 27px;
+    font-size: 14px;
+    border-radius: 6px;
+    gap: 16px;
+    line-height: 1.2;
+  }
+  .chapter-0 .button-primary {
+    font-weight: 750;
+    color: #17200d;
+  }
+  .chapter-0 .button-outline {
+    border-color: #dad9ca70;
+    background: #11131028;
+  }
+  .chapter-0 .button svg {
+    width: 19px;
+    height: 19px;
+  }
+  .chapter-0 .playback-controls {
+    gap: 16px;
+    border-left: 1px solid var(--line);
+    padding-left: 23px;
+    padding-block: 2px;
+    margin-bottom: 5px;
+  }
+  .chapter-0 .playback-controls button {
+    color: #e3e3d7;
+  }
+  .chapter-0 .sound-button {
+    gap: 10px;
+    font-size: 10px;
+  }
+  .chapter-0 .sound-button svg {
+    width: 20px;
+    height: 20px;
+  }
+  .chapter-0 .motion-button svg {
+    width: 15px;
+    height: 15px;
+  }
+}
+
+@layer responsive {
+  @media (min-width: 1600px) {
+    .chapter-0 .hero-portrait {
+      right: 7%;
+    }
+    .chapter-0 .hello-copy {
+      top: 18%;
+    }
+  }
+  @media (max-height: 780px) and (min-width: 901px) {
+    .chapter-0 .hello-copy {
+      top: 17%;
+    }
+    .chapter-0 h1 {
+      font-size: min(11vw, 17.4svh);
+    }
+    .chapter-0 .hero-actions {
+      margin-top: 22px;
+    }
+  }
+  @media (max-width: 1100px) and (min-width: 701px) and (orientation: landscape) {
+    .chapter-0 .hero-portrait {
+      right: -10%;
+    }
+    .chapter-0 .hello-copy {
+      top: 21%;
+    }
+    .chapter-0 h1 {
+      font-size: 13vw;
+    }
+    .chapter-0 .playback-controls {
+      gap: 13px;
+      padding-left: 15px;
+    }
+  }
+  @media (max-width: 700px), (max-width: 1100px) and (orientation: portrait) {
+    .chapter-0 {
+      --gutter: 24px;
+    }
+    .chapter-0 .site-header {
+      padding-block: 24px;
+      gap: 12px;
+    }
+    .chapter-0 .brand {
+      gap: 9px;
+      font-size: 10px;
+      letter-spacing: 0.12em;
+    }
+    .chapter-0 .brand strong {
+      font-size: 13px;
+    }
+    .chapter-0 .brand > span:last-child {
+      font-size: 10px;
+    }
+    .chapter-0 .hero-portrait {
+      height: 105svh;
+      top: 23%;
+      right: 50%;
+      transform: translateX(50%);
+      mask-image: linear-gradient(to bottom, black 55%, transparent 86%);
+    }
+    .chapter-0 .hello-copy {
+      inset: 14% var(--gutter) auto;
+    }
+    .chapter-0 .hello-copy .eyebrow {
+      display: none;
+    }
+    .chapter-0 h1 {
+      font-size: clamp(60px, 17vw, 112px);
+      letter-spacing: -0.075em;
+      line-height: 0.94;
+    }
+    .chapter-0 h1 span:nth-child(1),
+    .chapter-0 h1 span:nth-child(2) {
+      display: inline;
+    }
+    .chapter-0 h1 span:nth-child(1)::after {
+      content: ' ';
+    }
+    .chapter-0 .hero-actions {
+      position: fixed;
+      bottom: 17%;
+      left: var(--gutter);
+      right: var(--gutter);
+      margin: 0;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    .chapter-0 .hero-actions .button {
+      min-height: 43px;
+      font-size: 12px;
+    }
+    .chapter-0 .playback-controls {
+      padding-left: 12px;
+      gap: 10px;
+      margin: 0;
+    }
+    .chapter-0 .sound-button svg {
+      width: 17px;
+      height: 17px;
+    }
+    .chapter-0 .motion-button svg {
+      width: 12px;
+      height: 12px;
+    }
+    .chapter-0 .studio-background {
+      background: radial-gradient(ellipse at 50% 45%, #61503a 0, #27241d 38%, #111310 70%);
+    }
+  }
+  @media (max-width: 380px) {
+    .chapter-0 {
+      --gutter: 19px;
+    }
+    .chapter-0 .playback-controls {
+      gap: 8px;
+      padding-left: 9px;
+    }
+  }
+  @media (max-height: 600px) and (min-width: 701px) {
+    .chapter-0 .site-header {
+      padding-top: 14px;
+    }
+    .chapter-0 .hello-copy {
+      top: 17%;
+    }
+    .chapter-0 h1 {
+      font-size: 16svh;
+    }
+    .chapter-0 .hello-copy .eyebrow {
+      margin-bottom: 12px;
+    }
+    .chapter-0 .hero-actions {
+      margin-top: 14px;
+    }
+    .chapter-0 .hero-actions .button {
+      min-height: 39px;
+      padding-block: 9px;
+    }
+  }
+}
+
+@layer chapters {
+  .experience.chapter-0 {
+    --paper: #26332c;
+    --ink: #f7f6ee;
+    --lime: #426132;
+    --muted: #687165;
+    --line: #293d2824;
+    --sunshine: #d8f47d;
+    color-scheme: light;
+    color: var(--paper);
+  }
+  .experience.chapter-0 .studio-background {
+    background: #f7f6ee;
+  }
+  .experience.chapter-0 .studio-background::before {
+    display: none;
+  }
+  .experience.chapter-0 .studio-background::after {
+    opacity: 0.3;
+    background-image: radial-gradient(#84927342 0.8px, transparent 0.8px);
+    background-size: 24px 24px;
+    mask-image: linear-gradient(90deg, black, transparent 44%, transparent 58%, black);
+  }
+  .chapter-0 .site-header {
+    padding: 23px var(--gutter);
+    border-bottom: 1px solid #283d2815;
+    background: #f7f6eeeb;
+  }
+  .chapter-0 .brand {
+    gap: 12px;
+    font-size: 15px;
+    letter-spacing: 0;
+    text-transform: none;
+  }
+  .chapter-0 .brand strong {
+    font-size: 21px;
+    font-weight: 650;
+    letter-spacing: -0.065em;
+  }
+  .chapter-0 .brand > span:last-child {
+    font: 20px var(--display);
+    letter-spacing: 0;
+    color: #67745f;
+  }
+  .chapter-0 .header-nav {
+    gap: 23px;
+    font-size: 11px;
+  }
+  .chapter-0 .header-nav .contact-link {
+    padding: 12px 20px;
+    border-radius: 99px;
+    color: #253620;
+    background: var(--sunshine);
+    font-weight: 700;
+  }
+  .chapter-0 .chapter-menu {
+    background: #fffef8;
+    border-color: var(--line);
+    border-radius: 18px;
+    box-shadow: 0 20px 60px #31412620;
+  }
+  .chapter-0 .chapter-menu button {
+    font-size: 22px;
+  }
+  .chapter-0 .hello-copy {
+    top: 24%;
+    max-width: 53%;
+  }
+  .chapter-0 .hello-copy .eyebrow {
+    color: #62705d;
+    font-weight: 500;
+  }
+  .chapter-0 .live-dot {
+    background: #82a95d;
+    box-shadow: none;
+  }
+  .chapter-0 h1 {
+    font-size: clamp(78px, min(9vw, 16svh), 150px);
+    line-height: 0.9;
+    color: #26332c;
+  }
+  .chapter-0 .hello-portrait-frame {
+    position: absolute;
+    top: 12%;
+    right: 1.5%;
+    width: 50%;
+    height: 88%;
+    overflow: hidden;
+    mask-image: linear-gradient(to bottom, #000 98.9%, transparent 100%);
+  }
+  .chapter-0 .hero-portrait {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 14%;
+    transform: scale(0.95);
+    transform-origin: center bottom;
+    mask-image: none;
+  }
+  .chapter-0 .hero-actions .button {
+    min-height: 49px;
+    padding: 13px 24px;
+    border-radius: 999px;
+    color: #253620;
+    background: var(--sunshine);
+    border-color: var(--sunshine);
+    box-shadow: 0 4px 0 #314c2512;
+  }
+  .chapter-0 .hero-actions .button:hover {
+    background: #e1fa98;
+    border-color: #bad75c;
+  }
+  .chapter-0 .playback-controls button {
+    color: var(--muted);
+    background: #fffdf7;
+  }
+  @media (max-width: 700px), (max-width: 1100px) and (orientation: portrait) {
+    .chapter-0 .site-header {
+      padding: 18px var(--gutter);
+    }
+    .chapter-0 .brand {
+      gap: 8px;
+      font-size: 12px;
+    }
+    .chapter-0 .brand strong {
+      font-size: 17px;
+    }
+    .chapter-0 .brand > span:last-child {
+      font-size: 15px;
+    }
+    .chapter-0 .header-nav {
+      gap: 12px;
+    }
+    .chapter-0 .header-nav .contact-link {
+      padding: 10px 14px;
+    }
+    .chapter-0 .hello-copy {
+      top: 14%;
+      max-width: none;
+    }
+    .chapter-0 h1 {
+      font-size: clamp(52px, 14vw, 90px);
+      line-height: 0.95;
+    }
+    .chapter-0 h1 span:first-child {
+      margin-right: 0.14em;
+    }
+    .chapter-0 .hello-portrait-frame {
+      top: 34%;
+      right: 13%;
+      width: 74%;
+      height: 46%;
+    }
+    .chapter-0 .hero-portrait {
+      transform: scale(0.8);
+    }
+    .chapter-0 .hero-actions {
+      bottom: 9%;
+      left: var(--gutter);
+      right: var(--gutter);
+    }
+    .chapter-0 .hero-actions .button {
+      min-height: 46px;
+    }
+  }
+  @media (max-width: 380px) {
+    .chapter-0 .site-header {
+      padding-block: 14px;
+      gap: 6px;
+    }
+    .chapter-0 .brand {
+      gap: 6px;
+    }
+    .chapter-0 .brand strong {
+      font-size: 16px;
+    }
+    .chapter-0 .brand > span:last-child {
+      font-size: 13px;
+    }
+    .chapter-0 .header-nav {
+      gap: 8px;
+    }
+    .chapter-0 .header-nav .contact-link {
+      padding: 9px 11px;
+      white-space: nowrap;
+    }
+  }
+  @media (max-width: 700px) and (max-height: 650px) {
+    .chapter-0 .hello-portrait-frame {
+      height: 41%;
+    }
+    .chapter-0 .hero-actions {
+      bottom: 11%;
+    }
+  }
+}
